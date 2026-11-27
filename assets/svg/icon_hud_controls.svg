@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 64" width="448" height="64">
+  <!-- 7 Control Icons (7 x 64x64):
+       0: Pause | 1: Speaker On | 2: Muted | 3: Settings Gear | 4: Close X | 5: Padlock | 6: Globe/Language -->
+  <!-- 0. Pause (0..64) -->
+  <g transform="translate(0,0)">
+    <rect x="17" y="14" width="11" height="36" rx="4" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="36" y="14" width="11" height="36" rx="4" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="2.5"/>
+  </g>
+  <!-- 1. Speaker On (64..128) -->
+  <g transform="translate(64,0)">
+    <path d="M 12 25 L 22 25 L 34 14 L 34 50 L 22 39 L 12 39 Z" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M 41 23 Q 47 32 41 41" fill="none" stroke="#FFD86B" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 47 17 Q 56 32 47 47" fill="none" stroke="#FFD86B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- 2. Speaker Muted (128..192) -->
+  <g transform="translate(128,0)">
+    <path d="M 12 25 L 22 25 L 34 14 L 34 50 L 22 39 L 12 39 Z" fill="#C5BFE0" stroke="#1E1B2E" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M 41 24 L 53 40 M 53 24 L 41 40" stroke="#E86A58" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <!-- 3. Settings Gear (192..256) -->
+  <g transform="translate(192,0)">
+    <path d="M 28 10 L 36 10 L 37.5 16.5 L 42 18.5 L 47.5 15 L 53 20.5 L 49.5 26 L 51.5 30.5 L 58 32 L 58 40 L 51.5 41.5 L 49.5 46 L 53 51.5 L 47.5 57 L 42 53.5 L 37.5 55.5 L 36 62 L 28 62 L 26.5 55.5 L 22 53.5 L 16.5 57 L 11 51.5 L 14.5 46 L 12.5 41.5 L 6 40 L 6 32 L 12.5 30.5 L 14.5 26 L 11 20.5 L 16.5 15 L 22 18.5 L 26.5 16.5 Z"
+          transform="translate(0,-4)" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="32" cy="32" r="8.5" fill="#23203A" stroke="#1E1B2E" stroke-width="2.5"/>
+  </g>
+  <!-- 4. Close X (256..320) -->
+  <g transform="translate(256,0)">
+    <path d="M 18 18 L 46 46 M 46 18 L 18 46" stroke="#1E1B2E" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 18 18 L 46 46 M 46 18 L 18 46" stroke="#FFFDF7" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <!-- 5. Padlock (320..384) -->
+  <g transform="translate(320,0)">
+    <path d="M 21 28 L 21 21 A 11 11 0 0 1 43 21 L 43 28" fill="none" stroke="#C5BFE0" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 21 28 L 21 21 A 11 11 0 0 1 43 21 L 43 28" fill="none" stroke="#1E1B2E" stroke-width="1.5"/>
+    <rect x="15" y="27" width="34" height="26" rx="6" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="32" cy="38" r="3.5" fill="#241E38"/>
+    <path d="M 32 40 L 32 46" stroke="#241E38" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- 6. Globe / Language (384..448) -->
+  <g transform="translate(384,0)">
+    <circle cx="32" cy="32" r="21" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="32" cy="32" rx="10" ry="21" fill="none" stroke="#1E1B2E" stroke-width="2"/>
+    <line x1="12" y1="32" x2="52" y2="32" stroke="#1E1B2E" stroke-width="2"/>
+    <path d="M 15 21 Q 32 25 49 21" fill="none" stroke="#1E1B2E" stroke-width="1.8"/>
+    <path d="M 15 43 Q 32 39 49 43" fill="none" stroke="#1E1B2E" stroke-width="1.8"/>
+  </g>
+</svg>
+

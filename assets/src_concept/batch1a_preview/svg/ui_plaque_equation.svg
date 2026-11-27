@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 130" width="560" height="130">
+  <defs>
+    <linearGradient id="plaqueBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D294D"/>
+      <stop offset="100%" stop-color="#23203A"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottom lip -->
+  <rect x="14" y="8" width="532" height="118" rx="20" fill="#161426" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Plaque slate face -->
+  <rect x="14" y="4" width="532" height="116" rx="20" fill="url(#plaqueBg)" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Brass trim ring -->
+  <rect x="19" y="9" width="522" height="106" rx="16" fill="none" stroke="#F4B942" stroke-width="2.5"/>
+  <!-- Left & Right Brass End-Caps with Arcane Cyan Studs -->
+  <rect x="4" y="38" width="24" height="50" rx="8" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+  <circle cx="16" cy="63" r="6" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+  <rect x="532" y="38" width="24" height="50" rx="8" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+  <circle cx="544" cy="63" r="6" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+  <!-- Top sheen -->
+  <path d="M 40 13 L 520 13" stroke="#5A538C" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+</svg>
+

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="slateBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A2646"/>
+      <stop offset="100%" stop-color="#23203A"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer ink contour + grounded bevel -->
+  <rect x="4" y="8" width="592" height="408" rx="22" fill="#161426" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Main slate panel -->
+  <rect x="4" y="4" width="592" height="406" rx="22" fill="url(#slateBody)" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Gold frame border -->
+  <rect x="9" y="9" width="582" height="396" rx="18" fill="none" stroke="#F4B942" stroke-width="3"/>
+  <!-- Subtle inner slate-light trim -->
+  <rect x="16" y="16" width="568" height="382" rx="13" fill="none" stroke="#322E52" stroke-width="2"/>
+  <!-- Four simple brass corner brackets -->
+  <g fill="#F4B942" stroke="#1E1B2E" stroke-width="2">
+    <path d="M 10 38 L 10 18 Q 10 10 18 10 L 38 10 L 38 18 L 20 18 Q 18 18 18 20 L 18 38 Z"/>
+    <path d="M 590 38 L 590 18 Q 590 10 582 10 L 562 10 L 562 18 L 580 18 Q 582 18 582 20 L 582 38 Z"/>
+    <path d="M 10 372 L 10 392 Q 10 400 18 400 L 38 400 L 38 392 L 20 392 Q 18 392 18 390 L 18 372 Z"/>
+    <path d="M 590 372 L 590 392 Q 590 400 582 400 L 562 400 L 562 392 L 580 392 Q 582 392 582 390 L 582 372 Z"/>
+  </g>
+  <!-- Top center crest gem -->
+  <polygon points="300,3 310,11 300,19 290,11" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+</svg>
+

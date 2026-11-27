@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64">
+  <defs>
+    <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="55%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#E0961F"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottom bevel lip -->
+  <rect x="2" y="6" width="276" height="56" rx="14" fill="#8F5B09" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Main gold plaque -->
+  <rect x="2" y="2" width="276" height="54" rx="14" fill="url(#goldFill)" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Top 45-deg specular highlight -->
+  <path d="M 18 6 L 262 6" stroke="#FFF9EC" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <!-- Subtle inner border -->
+  <rect x="7" y="7" width="266" height="44" rx="10" fill="none" stroke="#FFF6D6" stroke-width="1" opacity="0.45"/>
+  <!-- Corner brass/diamond studs -->
+  <circle cx="18" cy="29" r="3.5" fill="#FFF6D6" stroke="#8F5B09" stroke-width="1.2"/>
+  <circle cx="262" cy="29" r="3.5" fill="#FFF6D6" stroke="#8F5B09" stroke-width="1.2"/>
+</svg>
+

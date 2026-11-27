@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1600" width="720" height="1600">
+  <defs>
+    <linearGradient id="portraitMapSea" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="45%" stop-color="#2D6A9F"/>
+      <stop offset="80%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#17153B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Scrollable 720x1600 Map Illustration (Panned inside 720x1280 Portrait Viewport) -->
+  <rect width="720" height="1600" fill="url(#portraitMapSea)"/>
+
+  <!-- Lower & Mid Continent Landmass (Bottom=Verdant Meadows -> Upward) -->
+  <path d="M 55 1480 Q 40 1290 120 1160 Q 75 980 140 830 Q 95 660 220 560 Q 430 510 595 620 Q 665 760 615 950 Q 675 1120 595 1300 Q 645 1440 480 1510 Q 250 1555 55 1480 Z"
+        fill="#4CAF50" stroke="#1E1B2E" stroke-width="3.5"/>
+
+  <!-- 1. Verdant Meadows (Bottom Base y=1410) -->
+  <path d="M 75 1460 Q 80 1320 265 1325 Q 355 1365 340 1495 Q 150 1525 75 1460 Z" fill="#58BD5C"/>
+  <rect x="135" y="1405" width="26" height="20" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="2"/>
+  <polygon points="131,1405 148,1390 165,1405" fill="#E86A58" stroke="#1E1B2E" stroke-width="2"/>
+
+  <!-- 2. Crystal Shores (Lower-Right Cove y=1320) -->
+  <path d="M 380 1420 Q 460 1330 600 1375 Q 570 1475 430 1485 Z" fill="#38BDF8" stroke="#1E1B2E" stroke-width="2.5"/>
+  <polygon points="480,1385 494,1340 508,1385" fill="#A5F3FC" stroke="#1E1B2E" stroke-width="2"/>
+  <polygon points="505,1392 520,1352 534,1392" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+
+  <!-- 3. Emberwood Forest (Left y=1185) -->
+  <circle cx="170" cy="1185" r="56" fill="#D97706" stroke="#1E1B2E" stroke-width="2.5"/>
+  <circle cx="220" cy="1165" r="42" fill="#F59E0B" stroke="#1E1B2E" stroke-width="2.5"/>
+
+  <!-- 4. Frostpeak (Right y=1060) -->
+  <polygon points="435,1115 495,995 555,1115" fill="#E0F2FE" stroke="#1E1B2E" stroke-width="2.5"/>
+  <polygon points="505,1115 560,1010 615,1115" fill="#93C5FD" stroke="#1E1B2E" stroke-width="2.5"/>
+
+  <!-- 5. Sunspire Desert (Left-Mid y=940) -->
+  <path d="M 105 975 Q 150 865 315 880 Q 345 970 250 1015 Q 125 1020 105 975 Z" fill="#F59E0B" stroke="#1E1B2E" stroke-width="2.5"/>
+  <polygon points="205,960 214,885 223,960" fill="#FDE68A" stroke="#1E1B2E" stroke-width="2"/>
+
+  <!-- 6. Mystic Hollow (Right-Mid y=805) -->
+  <ellipse cx="485" cy="810" rx="115" ry="72" fill="#3B266B" stroke="#1E1B2E" stroke-width="2.5"/>
+  <rect x="460" y="795" width="10" height="28" fill="#EDE1C5" stroke="#1E1B2E" stroke-width="2"/>
+  <path d="M 440 798 Q 465 764 490 798 Z" fill="#C4B5FD" stroke="#1E1B2E" stroke-width="2"/>
+
+  <!-- 7. Ashen Caldera (Left-Upper y=665) -->
+  <ellipse cx="225" cy="665" rx="115" ry="70" fill="#3B1D26" stroke="#1E1B2E" stroke-width="2.5"/>
+  <polygon points="175,685 225,595 275,685" fill="#2A1822" stroke="#1E1B2E" stroke-width="2.5"/>
+  <ellipse cx="225" cy="602" rx="18" ry="7" fill="#FB923C"/>
+
+  <!-- 8. Celestial Isles (Floating Sky Right y=495) -->
+  <g transform="translate(505, 505)">
+    <path d="M -90 15 L 90 15 L 40 75 L -25 82 Z" fill="#64748B" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="0" cy="14" rx="95" ry="22" fill="#E2E8F0" stroke="#1E1B2E" stroke-width="2.5"/>
+  </g>
+
+  <!-- 9. Moonveil Realm (Floating Crescent Left y=345) -->
+  <g transform="translate(220, 355)">
+    <path d="M -88 15 L 88 15 L 36 72 L -32 74 Z" fill="#23203A" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="0" cy="14" rx="92" ry="22" fill="#312E81" stroke="#1E1B2E" stroke-width="2.5"/>
+  </g>
+
+  <!-- 10. Numeria Citadel (Zenith Summit y=180) -->
+  <g transform="translate(360, 195)">
+    <path d="M -115 24 L 115 24 L 56 96 L -40 100 Z" fill="#4C426B" stroke="#1E1B2E" stroke-width="3"/>
+    <ellipse cx="0" cy="22" rx="120" ry="22" fill="#58BD5C" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="-60" y="-32" width="120" height="54" rx="6" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="-28" y="-84" width="56" height="106" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="2.5"/>
+    <polygon points="-36,-84 0,-130 36,-84" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="0" cy="-146" r="16" fill="none" stroke="#5AC8FA" stroke-width="4"/>
+  </g>
+
+  <!-- Vertical S-Curve Adventure Trail (1 -> 10) -->
+  <path d="M 195 1410 Q 340 1425 495 1355 Q 350 1245 200 1190 Q 355 1135 515 1070 Q 360 1005 215 950 Q 360 880 495 815 Q 360 740 225 665 Q 365 595 505 515 Q 360 435 220 365 Q 290 275 360 210"
+        fill="none" stroke="#1E1B2E" stroke-width="11" stroke-linecap="round" stroke-dasharray="14,12" opacity="0.55"/>
+  <path d="M 195 1410 Q 340 1425 495 1355 Q 350 1245 200 1190 Q 355 1135 515 1070 Q 360 1005 215 950 Q 360 880 495 815 Q 360 740 225 665 Q 365 595 505 515 Q 360 435 220 365 Q 290 275 360 210"
+        fill="none" stroke="#FFD86B" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="14,12"/>
+</svg>
+

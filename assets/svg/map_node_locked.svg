@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <linearGradient id="lStone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B6882"/>
+      <stop offset="100%" stop-color="#3E3B54"/>
+    </linearGradient>
+    <linearGradient id="lLock" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A94B8"/>
+      <stop offset="100%" stop-color="#534E70"/>
+    </linearGradient>
+  </defs>
+  <!-- Weathered Stone Medallion -->
+  <circle cx="48" cy="48" r="32" fill="url(#lStone)" stroke="#1E1B2E" stroke-width="3"/>
+  <circle cx="48" cy="48" r="24" fill="#2A273D" stroke="#4D4969" stroke-width="2"/>
+  <!-- Crossed Arcane Binding Chains -->
+  <path d="M 24 30 L 72 66 M 72 30 L 24 66" stroke="#8580A3" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 4"/>
+  <path d="M 24 30 L 72 66 M 72 30 L 24 66" stroke="#1E1B2E" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Center Padlock -->
+  <path d="M 40 43 L 40 36 A 8 8 0 0 1 56 36 L 56 43" fill="none" stroke="#B7B2CF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 40 43 L 40 36 A 8 8 0 0 1 56 36 L 56 43" fill="none" stroke="#1E1B2E" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="35" y="42" width="26" height="22" rx="5" fill="url(#lLock)" stroke="#1E1B2E" stroke-width="2.4"/>
+  <!-- Keyhole -->
+  <circle cx="48" cy="51" r="3" fill="#1E1B2E"/>
+  <polygon points="46.2,52 49.8,52 50.8,59 45.2,59" fill="#1E1B2E"/>
+</svg>
+

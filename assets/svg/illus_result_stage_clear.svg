@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200">
+  <defs>
+    <radialGradient id="scGlow" cx="50%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#FFF5C0" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#F4B942" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F4B942" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scGold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0A8"/>
+      <stop offset="55%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#B87A14"/>
+    </linearGradient>
+    <linearGradient id="scPage" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#EDE0C2"/>
+    </linearGradient>
+  </defs>
+  <!-- Radial Light Burst -->
+  <circle cx="210" cy="108" r="95" fill="url(#scGlow)"/>
+  <g stroke="#FFD86B" stroke-width="3" stroke-linecap="round" opacity="0.72">
+    <line x1="210" y1="16" x2="210" y2="38"/>
+    <line x1="158" y1="26" x2="172" y2="48"/>
+    <line x1="262" y1="26" x2="248" y2="48"/>
+    <line x1="115" y1="54" x2="140" y2="70"/>
+    <line x1="305" y1="54" x2="280" y2="70"/>
+  </g>
+  <!-- Golden Laurel Wreath -->
+  <g fill="url(#scGold)" stroke="#1E1B2E" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M 192 174 Q 112 162 96 96 Q 118 118 134 140 Q 158 158 196 164 Z"/>
+    <path d="M 228 174 Q 308 162 324 96 Q 302 118 286 140 Q 262 158 224 164 Z"/>
+    <ellipse cx="112" cy="112" rx="14" ry="8" transform="rotate(-38 112 112)"/>
+    <ellipse cx="132" cy="138" rx="15" ry="8" transform="rotate(-22 132 138)"/>
+    <ellipse cx="162" cy="158" rx="15" ry="8" transform="rotate(-10 162 158)"/>
+    <ellipse cx="308" cy="112" rx="14" ry="8" transform="rotate(38 308 112)"/>
+    <ellipse cx="288" cy="138" rx="15" ry="8" transform="rotate(22 288 138)"/>
+    <ellipse cx="258" cy="158" rx="15" ry="8" transform="rotate(10 258 158)"/>
+  </g>
+  <!-- Emerald Ribbon Bow -->
+  <path d="M 155 166 L 265 166 L 254 186 L 210 178 L 166 186 Z" fill="#38C172" stroke="#1E1B2E" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Open Glowing Spellbook -->
+  <path d="M 142 84 Q 176 74 210 92 Q 244 74 278 84 L 270 144 Q 240 134 210 146 Q 180 134 150 144 Z" fill="#23203A" stroke="#1E1B2E" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 148 80 Q 178 70 210 88 Q 242 70 272 80 L 264 138 Q 236 128 210 140 Q 184 128 156 138 Z" fill="url(#scPage)" stroke="#1E1B2E" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="210" y1="88" x2="210" y2="140" stroke="#C9B48B" stroke-width="2.2"/>
+  <!-- Arcane Rune Lines on Pages -->
+  <line x1="164" y1="98" x2="196" y2="96" stroke="#5AC8FA" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="166" y1="110" x2="194" y2="108" stroke="#F4B942" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="224" y1="96" x2="256" y2="98" stroke="#38C172" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="226" y1="108" x2="254" y2="110" stroke="#5AC8FA" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Floating Crest Star above Tome -->
+  <polygon points="210,38 216,52 231,54 220,64 223,79 210,72 197,79 200,64 189,54 204,52" fill="#FFD86B" stroke="#1E1B2E" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
+

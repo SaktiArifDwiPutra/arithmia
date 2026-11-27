@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="slimeBody" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="55%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5A3E99"/>
+    </linearGradient>
+    <radialGradient id="slimeInnerGlow" cx="0.4" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#5A3E99" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldEye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="55%" stop-color="#FFD86B"/>
+      <stop offset="100%" stop-color="#E0961F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Solid white concept backdrop (matches AI concept sheets) -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+
+  <!-- Floating Discord Magic Motes -->
+  <g stroke="#1E1B2E" stroke-width="5">
+    <circle cx="235" cy="370" r="18" fill="#C4B5FD"/>
+    <circle cx="805" cy="310" r="22" fill="#A78BFA"/>
+    <polygon points="755,215 768,242 795,255 768,268 755,295 742,268 715,255 742,242" fill="#FFD86B"/>
+    <circle cx="205" cy="540" r="11" fill="#FFD86B"/>
+  </g>
+
+  <!-- Bouncy Droplet Slime Body (facing LEFT) -->
+  <path d="M 518 165
+           C 572 165, 622 255, 672 308
+           C 722 362, 818 425, 836 556
+           C 855 690, 772 818, 520 828
+           C 265 838, 178 712, 198 564
+           C 214 445, 294 375, 368 312
+           C 432 258, 464 165, 518 165 Z"
+        fill="url(#slimeBody)" stroke="#1E1B2E" stroke-width="11" stroke-linejoin="round"/>
+
+  <!-- Inner luminescence -->
+  <path d="M 518 178
+           C 566 178, 612 262, 660 314
+           C 708 366, 800 426, 818 552
+           C 835 676, 756 798, 520 808
+           C 282 818, 198 700, 216 562
+           C 231 450, 308 382, 378 320
+           C 438 267, 470 178, 518 178 Z"
+        fill="url(#slimeInnerGlow)"/>
+
+  <!-- Cel-shaded bottom shadow crescent -->
+  <path d="M 218 642
+           C 254 756, 368 812, 520 806
+           C 686 800, 792 732, 816 616
+           C 776 700, 665 748, 514 752
+           C 364 756, 260 714, 218 642 Z"
+        fill="#3B266B" opacity="0.72"/>
+
+  <!-- Small wavy slime drip at base -->
+  <path d="M 710 792 C 745 786, 780 802, 776 820 C 772 835, 725 834, 688 824 Z"
+        fill="#5A3E99" stroke="#1E1B2E" stroke-width="9" stroke-linejoin="round"/>
+
+  <!-- Swirling Arcane Discord Rune on right flank -->
+  <path d="M 658 552
+           C 696 520, 742 542, 740 584
+           C 738 624, 694 646, 658 624
+           C 634 608, 636 574, 662 566
+           C 682 560, 696 576, 688 592"
+        fill="none" stroke="#23203A" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 658 548
+           C 696 516, 742 538, 740 580"
+        fill="none" stroke="#DDD6FE" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Top-left 45-degree glossy jelly highlights -->
+  <ellipse cx="364" cy="382" rx="46" ry="22" transform="rotate(-34 364 382)" fill="#F5F3FF" opacity="0.88"/>
+  <circle cx="316" cy="442" r="14" fill="#F5F3FF" opacity="0.82"/>
+  <ellipse cx="496" cy="245" rx="16" ry="30" transform="rotate(-12 496 245)" fill="#F5F3FF" opacity="0.55"/>
+
+  <!-- Expressive Mischievous Golden Eyes (oriented slightly left) -->
+  <!-- Left Eye -->
+  <g transform="translate(335, 515)">
+    <ellipse cx="0" cy="0" rx="52" ry="62" fill="#1E1B2E"/>
+    <ellipse cx="-2" cy="2" rx="42" ry="52" fill="url(#goldEye)"/>
+    <ellipse cx="-8" cy="-4" rx="19" ry="25" fill="#8F5B09" opacity="0.35"/>
+    <circle cx="-14" cy="-18" r="14" fill="#FFFDF7"/>
+    <circle cx="12" cy="18" r="7" fill="#FFFDF7" opacity="0.9"/>
+    <!-- Cute mischievous brow -->
+    <path d="M -40 -50 Q -4 -36 44 -46" fill="none" stroke="#1E1B2E" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Eye -->
+  <g transform="translate(515, 520)">
+    <ellipse cx="0" cy="0" rx="56" ry="66" fill="#1E1B2E"/>
+    <ellipse cx="-2" cy="2" rx="45" ry="55" fill="url(#goldEye)"/>
+    <ellipse cx="-8" cy="-4" rx="20" ry="26" fill="#8F5B09" opacity="0.35"/>
+    <circle cx="-15" cy="-20" r="15" fill="#FFFDF7"/>
+    <circle cx="13" cy="18" r="7.5" fill="#FFFDF7" opacity="0.9"/>
+    <!-- Cute mischievous brow -->
+    <path d="M -52 -48 Q -2 -38 54 -56" fill="none" stroke="#1E1B2E" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cute Cheek Blushes & Playful Smile -->
+  <ellipse cx="268" cy="596" rx="26" ry="13" fill="#E879F9" opacity="0.45"/>
+  <ellipse cx="585" cy="602" rx="26" ry="13" fill="#E879F9" opacity="0.45"/>
+  <path d="M 382 612 Q 404 636 426 616 Q 448 636 470 612"
+        fill="none" stroke="#1E1B2E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

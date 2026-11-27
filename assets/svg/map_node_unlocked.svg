@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <radialGradient id="gGem" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#A8FFD0"/>
+      <stop offset="45%" stop-color="#38C172"/>
+      <stop offset="100%" stop-color="#1E7B47"/>
+    </radialGradient>
+    <linearGradient id="gGoldRing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE680"/>
+      <stop offset="55%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#B87A14"/>
+    </linearGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#161426" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <g filter="url(#drop)">
+    <!-- Compass Points -->
+    <polygon points="48,5 54,19 42,19" fill="url(#gGoldRing)" stroke="#1E1B2E" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="48,91 54,77 42,77" fill="url(#gGoldRing)" stroke="#1E1B2E" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="5,48 19,42 19,54" fill="url(#gGoldRing)" stroke="#1E1B2E" stroke-width="2.2" stroke-linejoin="round"/>
+    <polygon points="91,48 77,42 77,54" fill="url(#gGoldRing)" stroke="#1E1B2E" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Ornate Gold Outer Ring -->
+    <circle cx="48" cy="48" r="32" fill="url(#gGoldRing)" stroke="#1E1B2E" stroke-width="3"/>
+    <circle cx="48" cy="48" r="24" fill="#23203A" stroke="#C98A22" stroke-width="2"/>
+    <!-- Emerald Gem Core -->
+    <circle cx="48" cy="48" r="19" fill="url(#gGem)" stroke="#1E1B2E" stroke-width="2.2"/>
+    <!-- Facet Highlights -->
+    <polygon points="48,33 58,48 48,63 38,48" fill="#FFFDF7" opacity="0.22"/>
+    <ellipse cx="42" cy="40" rx="5.5" ry="3" transform="rotate(-25 42 40)" fill="#FFFDF7" opacity="0.72"/>
+  </g>
+</svg>
+

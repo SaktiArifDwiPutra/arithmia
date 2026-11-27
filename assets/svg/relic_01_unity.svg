@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="rAura" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#FFF0A8" stop-opacity="0.75"/>
+      <stop offset="65%" stop-color="#38C172" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38C172" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rSeed" x1="25%" y1="15%" x2="75%" y2="85%">
+      <stop offset="0%" stop-color="#FFF5C0"/>
+      <stop offset="45%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#C97914"/>
+    </linearGradient>
+    <linearGradient id="rLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#74F2A8"/>
+      <stop offset="100%" stop-color="#2B8A4E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="60" r="56" fill="url(#rAura)"/>
+  <!-- Golden Prime Ring Halo -->
+  <circle cx="64" cy="62" r="44" fill="none" stroke="#F4B942" stroke-width="4" stroke-dasharray="14 6"/>
+  <circle cx="64" cy="62" r="44" fill="none" stroke="#1E1B2E" stroke-width="1.5" opacity="0.5"/>
+  <!-- Cradling Emerald Leaves -->
+  <path d="M 64 98 Q 30 92 22 60 Q 44 66 58 84 Z" fill="url(#rLeaf)" stroke="#1E1B2E" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M 64 98 Q 98 92 106 60 Q 84 66 70 84 Z" fill="url(#rLeaf)" stroke="#1E1B2E" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Glowing Acorn-Crystal Core (Prime Seed of Unity) -->
+  <path d="M 64 30 C 80 42 84 66 64 88 C 44 66 48 42 64 30 Z" fill="url(#rSeed)" stroke="#1E1B2E" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Leafy Acorn Cap -->
+  <path d="M 46 42 Q 64 22 82 42 Q 64 49 46 42 Z" fill="#8A572C" stroke="#1E1B2E" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 64 26 L 64 17" stroke="#6E4422" stroke-width="4" stroke-linecap="round"/>
+  <!-- Engraved Numeral "1" Rune Glow -->
+  <path d="M 64 49 L 64 72 M 59 53 L 64 49" fill="none" stroke="#FFFDF7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Sparkle Accents -->
+  <polygon points="30,30 33,36 39,39 33,42 30,48 27,42 21,39 27,36" fill="#FFD86B"/>
+  <polygon points="98,28 100,33 105,35 100,37 98,42 96,37 91,35 96,33" fill="#74F2A8"/>
+</svg>
+

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Adventure — Batch 1A Visual Direction &amp; UI Style Exploration</title>
+  <style>
+    :root {
+      --bg-canvas: #161426;
+      --surface-slate: #23203A;
+      --surface-slate-light: #322E52;
+      --border-gold: #F4B942;
+      --text-light: #FFFDF7;
+      --text-muted: #C5BFE0;
+      --text-gold: #FFD86B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px;
+      background: var(--bg-canvas);
+      color: var(--text-light);
+      font-family: "Nunito", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    header {
+      max-width: 1440px;
+      margin: 0 auto 28px;
+      padding: 20px 24px;
+      background: var(--surface-slate);
+      border: 2px solid var(--border-gold);
+      border-radius: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-family: "Fredoka", "Trebuchet MS", sans-serif;
+      font-size: 26px;
+      color: var(--text-gold);
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .pill-badge {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface-slate-light);
+      border: 1.5px solid var(--border-gold);
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--text-gold);
+    }
+    .board {
+      max-width: 1440px;
+      margin: 0 auto 32px;
+      background: var(--surface-slate);
+      border: 2px solid var(--surface-slate-light);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .board h2 {
+      margin: 0 0 12px;
+      font-family: "Fredoka", "Trebuchet MS", sans-serif;
+      font-size: 20px;
+      color: var(--text-gold);
+    }
+    .board img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 2px solid #1E1B2E;
+      background: #0D0B18;
+    }
+    .mockups-grid {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.75fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .mockups-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Math Adventure — Batch 1A UI Style Exploration</h1>
+      <p class="subtitle">Storybook Arcane Fantasy • Scalable SVG Vector Components • Dual Language (EN/ID) • Landscape &amp; Portrait Preview</p>
+    </div>
+    <span class="pill-badge">CONCEPT PREVIEW ONLY — NOT PRODUCTION ASSETS</span>
+  </header>
+
+  <section class="board">
+    <h2>1. Cohesive UI Kit &amp; State Matrix (Vector SVG)</h2>
+    <img src="./preview_ui_kit_sheet.svg" alt="Batch 1A UI Kit Preview Sheet" />
+  </section>
+
+  <div class="mockups-grid">
+    <section class="board">
+      <h2>2. Landscape Gameplay Mockup (1280×720 — EN)</h2>
+      <img src="./preview_gameplay_landscape.svg" alt="Landscape Gameplay Mockup" />
+    </section>
+
+    <section class="board">
+      <h2>3. Portrait Gameplay Mockup (720×1280 — ID)</h2>
+      <img src="./preview_gameplay_portrait.svg" alt="Portrait Gameplay Mockup" />
+    </section>
+  </div>
+</body>
+</html>
+

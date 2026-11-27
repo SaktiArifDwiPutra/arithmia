@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="vmSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58B7E5"/>
+      <stop offset="60%" stop-color="#AEE4F8"/>
+      <stop offset="100%" stop-color="#ECFCCB"/>
+    </linearGradient>
+    <linearGradient id="vmGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#56BA59"/>
+      <stop offset="28%" stop-color="#409A48"/>
+      <stop offset="100%" stop-color="#22522B"/>
+    </linearGradient>
+    <linearGradient id="vmPath" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8DCC0"/>
+      <stop offset="100%" stop-color="#C8B690"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Calm Upper Sky (keeps y=95..245 Equation Plaque clear!) -->
+  <rect width="1280" height="720" fill="url(#vmSky)"/>
+
+  <!-- Fluffy Storybook Clouds (side-weighted away from central plaque) -->
+  <g fill="#FFFDF7" opacity="0.82">
+    <path d="M 65 130 Q 95 96 145 106 Q 185 75 235 102 Q 275 98 292 130 Z"/>
+    <path d="M 970 118 Q 1002 86 1055 96 Q 1098 68 1152 94 Q 1192 90 1212 118 Z"/>
+  </g>
+
+  <!-- Distant Rolling Emerald Hills -->
+  <path d="M 0 405 Q 240 315 510 385 Q 780 305 1050 375 Q 1180 340 1280 370 L 1280 720 L 0 720 Z" fill="#77C97A" opacity="0.72"/>
+  <path d="M 0 435 Q 310 370 640 425 Q 980 375 1280 420 L 1280 720 L 0 720 Z" fill="#5CB561"/>
+
+  <!-- Left Horizon Cozy Village Cottages -->
+  <g stroke="#1E1B2E" stroke-width="2">
+    <rect x="85" y="370" width="54" height="42" fill="#F9F2E1"/>
+    <polygon points="75,372 112,340 149,372" fill="#E86A58"/>
+    <rect x="104" y="388" width="14" height="24" fill="#6E4432"/>
+    <rect x="155" y="382" width="46" height="34" fill="#F9F2E1"/>
+    <polygon points="148,384 178,356 208,384" fill="#E86A58"/>
+  </g>
+
+  <!-- Right Horizon Ancient Mossy Stone Aqueduct Ruins -->
+  <g fill="#A8B5A2" stroke="#1E1B2E" stroke-width="2.2">
+    <rect x="1025" y="330" width="210" height="82"/>
+    <path d="M 1055 412 L 1055 362 A 22 22 0 0 1 1099 362 L 1099 412 Z" fill="#AEE4F8"/>
+    <path d="M 1135 412 L 1135 362 A 22 22 0 0 1 1179 362 L 1179 412 Z" fill="#AEE4F8"/>
+    <ellipse cx="1065" cy="332" rx="34" ry="12" fill="#4CAF50"/>
+    <ellipse cx="1185" cy="332" rx="42" ry="14" fill="#4CAF50"/>
+  </g>
+
+  <!-- Midground Framing Trees (Left & Right Edges — Center Arena Open!) -->
+  <g stroke="#1E1B2E" stroke-width="2.8">
+    <!-- Left Oak -->
+    <rect x="44" y="325" width="38" height="135" fill="#6E4432"/>
+    <circle cx="64" cy="290" r="64" fill="#3D9445"/>
+    <circle cx="24" cy="315" r="46" fill="#4CAF50"/>
+    <circle cx="104" cy="312" r="48" fill="#58BD5C"/>
+    <!-- Right Oak -->
+    <rect x="1192" y="318" width="40" height="145" fill="#6E4432"/>
+    <circle cx="1212" cy="278" r="68" fill="#3D9445"/>
+    <circle cx="1165" cy="306" r="48" fill="#4CAF50"/>
+    <circle cx="1252" cy="305" r="45" fill="#58BD5C"/>
+  </g>
+
+  <!-- Foreground Meadow & Flat Arena Cobblestone Path (y=455..538) -->
+  <rect x="0" y="445" width="1280" height="275" fill="url(#vmGround)"/>
+  <line x1="0" y1="445" x2="1280" y2="445" stroke="#8CE08A" stroke-width="3" opacity="0.6"/>
+
+  <!-- Clear Encounter Road -->
+  <path d="M 0 472 Q 340 456 640 468 Q 960 480 1280 462 L 1280 532 Q 940 546 640 534 Q 320 522 0 536 Z"
+        fill="url(#vmPath)" stroke="#7A6B52" stroke-width="2.5"/>
+  <!-- Subtle Stepping Cobblestones -->
+  <g fill="#D8C9A6" stroke="#8C7B60" stroke-width="1.5" opacity="0.75">
+    <ellipse cx="260" cy="496" rx="28" ry="8"/>
+    <ellipse cx="340" cy="508" rx="22" ry="7"/>
+    <ellipse cx="640" cy="498" rx="32" ry="9"/>
+    <ellipse cx="965" cy="496" rx="28" ry="8"/>
+    <ellipse cx="1040" cy="510" rx="24" ry="7"/>
+  </g>
+
+  <!-- Mossy Rocks & Wildflowers framing Lower Corners (Answer Cards Band y=550..665 darker grass) -->
+  <g stroke="#1E1B2E" stroke-width="2">
+    <path d="M 18 525 Q 48 485 88 518 Q 108 538 22 542 Z" fill="#8C9988"/>
+    <path d="M 1185 526 Q 1220 486 1262 518 Q 1272 540 1180 540 Z" fill="#8C9988"/>
+  </g>
+  <g>
+    <circle cx="96" cy="466" r="5" fill="#FFD86B" stroke="#1E1B2E" stroke-width="1.4"/>
+    <circle cx="122" cy="458" r="4.5" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="1.4"/>
+    <circle cx="1145" cy="462" r="5" fill="#FFD86B" stroke="#1E1B2E" stroke-width="1.4"/>
+    <circle cx="1175" cy="472" r="4.5" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="1.4"/>
+  </g>
+
+  <!-- Subtle Drifting Golden Pollen Motes -->
+  <g fill="#D9F99D" opacity="0.8">
+    <circle cx="230" cy="275" r="4"/>
+    <circle cx="485" cy="310" r="3"/>
+    <circle cx="810" cy="295" r="3.5"/>
+    <circle cx="1040" cy="260" r="4"/>
+  </g>
+</svg>
+

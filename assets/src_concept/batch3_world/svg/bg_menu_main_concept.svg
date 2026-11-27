@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="skyMenu" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#3898D8"/>
+      <stop offset="52%" stop-color="#7FD3F2"/>
+      <stop offset="100%" stop-color="#FFE9A8"/>
+    </linearGradient>
+    <radialGradient id="abacusGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#5AC8FA" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#FFD86B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFD86B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cliffGrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58BD5C"/>
+      <stop offset="45%" stop-color="#3D9445"/>
+      <stop offset="100%" stop-color="#245B2E"/>
+    </linearGradient>
+    <linearGradient id="citadelStone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9F2E1"/>
+      <stop offset="100%" stop-color="#B8B2D8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Warm Horizon Glow -->
+  <rect width="1280" height="720" fill="url(#skyMenu)"/>
+  <circle cx="885" cy="185" r="220" fill="url(#abacusGlow)" opacity="0.55"/>
+
+  <!-- Soft Storybook Clouds -->
+  <g fill="#FFFDF7" opacity="0.82">
+    <path d="M 90 155 Q 115 120 165 130 Q 205 95 260 122 Q 305 118 320 155 Z"/>
+    <path d="M 990 125 Q 1020 92 1070 102 Q 1110 72 1165 98 Q 1210 95 1230 125 Z"/>
+    <path d="M 430 225 Q 455 198 495 205 Q 530 185 570 208 Q 600 205 615 225 Z" opacity="0.65"/>
+  </g>
+
+  <!-- Distant Mountain Peaks & Floating Sky Isles -->
+  <path d="M 0 430 L 140 315 L 285 405 L 440 295 L 610 420 L 760 330 L 940 435 L 1120 325 L 1280 410 L 1280 720 L 0 720 Z" fill="#5D7CB8" opacity="0.45"/>
+  <path d="M 0 465 Q 240 390 480 455 Q 760 400 1040 460 Q 1180 425 1280 455 L 1280 720 L 0 720 Z" fill="#4A8D6E" opacity="0.7"/>
+
+  <!-- Floating Celestial Island (Left-Mid) -->
+  <g transform="translate(430, 225) scale(0.85)">
+    <path d="M -55 0 L 55 0 L 25 46 L -18 52 Z" fill="#6E5A7A" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="0" cy="0" rx="58" ry="12" fill="#58BD5C" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="-14" y="-32" width="28" height="32" fill="url(#citadelStone)" stroke="#1E1B2E" stroke-width="2"/>
+    <polygon points="-18,-32 0,-54 18,-32" fill="#3B82C4" stroke="#1E1B2E" stroke-width="2"/>
+  </g>
+
+  <!-- Grand Floating Numeria Citadel & Glowing Grand Abacus (Open Center Sky) -->
+  <g transform="translate(615, 270) scale(0.86)">
+    <!-- Floating Island Rock Underside -->
+    <path d="M -165 35 L 165 35 L 95 135 L 10 168 L -85 125 Z" fill="#4C426B" stroke="#1E1B2E" stroke-width="3"/>
+    <path d="M -110 35 L 110 35 L 45 122 L -45 110 Z" fill="#322E52" opacity="0.6"/>
+    <!-- Waterfalls cascading off citadel island -->
+    <path d="M -90 36 L -78 155 M 88 36 L 98 145" stroke="#5AC8FA" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+    <!-- Citadel Base & Walls -->
+    <ellipse cx="0" cy="34" rx="170" ry="22" fill="#58BD5C" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="-112" y="-42" width="224" height="76" rx="8" fill="url(#citadelStone)" stroke="#1E1B2E" stroke-width="3"/>
+    <!-- Side Spires -->
+    <rect x="-132" y="-85" width="38" height="118" fill="url(#citadelStone)" stroke="#1E1B2E" stroke-width="3"/>
+    <polygon points="-140,-85 -113,-135 -86,-85" fill="#3B82C4" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="94" y="-85" width="38" height="118" fill="url(#citadelStone)" stroke="#1E1B2E" stroke-width="3"/>
+    <polygon points="86,-85 113,-135 140,-85" fill="#3B82C4" stroke="#1E1B2E" stroke-width="3"/>
+    <!-- Central Grand Tower -->
+    <rect x="-46" y="-135" width="92" height="165" fill="url(#citadelStone)" stroke="#1E1B2E" stroke-width="3"/>
+    <polygon points="-56,-135 0,-205 56,-135" fill="#F4B942" stroke="#1E1B2E" stroke-width="3"/>
+    <!-- Grand Abacus Halo Emblem atop Spire -->
+    <circle cx="0" cy="-232" r="46" fill="url(#abacusGlow)"/>
+    <circle cx="0" cy="-232" r="26" fill="none" stroke="#FFD86B" stroke-width="5"/>
+    <line x1="-18" y1="-238" x2="18" y2="-238" stroke="#FFD86B" stroke-width="3"/>
+    <line x1="-18" y1="-226" x2="18" y2="-226" stroke="#FFD86B" stroke-width="3"/>
+    <circle cx="-8" cy="-238" r="4" fill="#5AC8FA"/>
+    <circle cx="8" cy="-226" r="4" fill="#5AC8FA"/>
+  </g>
+
+  <!-- Winding Valley River -->
+  <path d="M 740 430 Q 610 465 650 515 Q 690 555 510 595 L 620 620 Q 760 560 720 510 Q 690 465 780 435 Z" fill="#5AC8FA" opacity="0.72"/>
+
+  <!-- Foreground Cliffside Adventure Terrace (Left Hero Stage + Calm Right UI Zone) -->
+  <path d="M 0 515 Q 240 480 480 540 Q 760 585 1280 505 L 1280 720 L 0 720 Z" fill="url(#cliffGrass)" stroke="#1E1B2E" stroke-width="3"/>
+  <!-- Warm Cobblestone Overlook Path -->
+  <path d="M 65 720 Q 175 615 380 585 Q 590 565 710 615 Q 520 655 340 720 Z" fill="#D8C9A6" stroke="#6E5A44" stroke-width="2.5"/>
+  <!-- Cliff Edge Wildflowers & Bush Silhouettes -->
+  <g stroke="#1E1B2E" stroke-width="2.5">
+    <circle cx="62" cy="542" r="36" fill="#3D9445"/>
+    <circle cx="105" cy="555" r="28" fill="#4CAF50"/>
+    <circle cx="1215" cy="528" r="42" fill="#3D9445"/>
+    <circle cx="1165" cy="548" r="30" fill="#4CAF50"/>
+  </g>
+  <g>
+    <circle cx="155" cy="585" r="6" fill="#FFD86B" stroke="#1E1B2E" stroke-width="1.5"/>
+    <circle cx="195" cy="602" r="5" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="1.5"/>
+    <circle cx="485" cy="575" r="6" fill="#FFD86B" stroke="#1E1B2E" stroke-width="1.5"/>
+    <circle cx="1080" cy="560" r="6" fill="#FFD86B" stroke="#1E1B2E" stroke-width="1.5"/>
+  </g>
+
+  <!-- Subtle Drifting Arcane Motes -->
+  <g fill="#FFD86B" opacity="0.7">
+    <circle cx="320" cy="280" r="4"/>
+    <circle cx="680" cy="180" r="3.5"/>
+    <circle cx="1085" cy="240" r="4.5"/>
+    <circle cx="450" cy="460" r="3"/>
+  </g>
+</svg>
+

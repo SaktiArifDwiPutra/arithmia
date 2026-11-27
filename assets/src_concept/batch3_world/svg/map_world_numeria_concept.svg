@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="oceanMap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A68"/>
+      <stop offset="50%" stop-color="#2D6A9F"/>
+      <stop offset="100%" stop-color="#48BFE3"/>
+    </linearGradient>
+    <radialGradient id="nebulaSky" cx="0.78" cy="0.22" r="0.38">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#2E1F47" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1E3A68" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Cartographic Sea & Astral Upper-Right Realm -->
+  <rect width="1280" height="720" fill="url(#oceanMap)"/>
+  <rect width="1280" height="720" fill="url(#nebulaSky)"/>
+
+  <!-- Subtle Nautical Compass & Map Grid Lines -->
+  <g stroke="#FFFDF7" stroke-width="1" opacity="0.10">
+    <circle cx="640" cy="360" r="290" fill="none" stroke-dasharray="8,8"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+  </g>
+
+  <!-- Main Continent of Numeria (Coherent Geographical Landmass) -->
+  <!-- Shallow turquoise coastal shelf -->
+  <path d="M 55 520 Q 50 380 125 260 Q 190 130 335 160 Q 465 185 525 275 Q 645 255 755 340 Q 915 390 935 505 Q 840 615 620 600 Q 430 645 265 620 Q 90 615 55 520 Z"
+        fill="#7DE2F5" opacity="0.35"/>
+  <!-- Continent Base Landmass -->
+  <path d="M 75 510 Q 72 390 140 270 Q 202 150 328 175 Q 448 198 505 288 Q 625 270 735 352 Q 890 400 905 498 Q 820 595 615 580 Q 435 622 275 602 Q 112 595 75 510 Z"
+        fill="#4CAF50" stroke="#1E1B2E" stroke-width="3.5"/>
+
+  <!-- BIOME 4: Frostpeak (Northwest Glacial Mountains) -->
+  <path d="M 135 280 Q 195 148 335 175 Q 405 190 420 265 Q 290 295 135 280 Z" fill="#93C5FD" stroke="#1E1B2E" stroke-width="2.5"/>
+  <g fill="#E0F2FE" stroke="#1E1B2E" stroke-width="2">
+    <polygon points="185,250 228,155 270,250"/>
+    <polygon points="245,255 292,142 340,255"/>
+    <polygon points="310,255 352,175 395,255"/>
+  </g>
+
+  <!-- BIOME 3: Emberwood Forest (West-Central Autumnal Woods) -->
+  <path d="M 105 420 Q 125 315 245 310 Q 365 315 380 425 Q 245 450 105 420 Z" fill="#B45309" opacity="0.88" stroke="#1E1B2E" stroke-width="2"/>
+  <g stroke="#1E1B2E" stroke-width="2">
+    <circle cx="170" cy="365" r="22" fill="#D97706"/>
+    <circle cx="215" cy="350" r="26" fill="#F59E0B"/>
+    <circle cx="268" cy="375" r="22" fill="#D97706"/>
+    <circle cx="315" cy="362" r="20" fill="#FBBF24"/>
+  </g>
+
+  <!-- BIOME 1: Verdant Meadows (Southwest Sunlit Hills & Village) -->
+  <path d="M 78 510 Q 90 435 210 435 Q 275 455 268 575 Q 130 585 78 510 Z" fill="#58BD5C"/>
+  <g stroke="#1E1B2E" stroke-width="2">
+    <rect x="115" y="485" width="24" height="18" fill="#F9F2E1"/>
+    <polygon points="111,485 127,472 143,485" fill="#E86A58"/>
+    <rect x="150" y="495" width="22" height="16" fill="#F9F2E1"/>
+    <polygon points="146,495 161,483 176,495" fill="#E86A58"/>
+    <!-- Mossy Arch Landmark -->
+    <path d="M 205 520 L 205 495 A 14 14 0 0 1 233 495 L 233 520" fill="none" stroke="#A8B5A2" stroke-width="7"/>
+  </g>
+
+  <!-- BIOME 2: Crystal Shores (Southern Lagoon Bay & Prism Crystals) -->
+  <path d="M 255 595 Q 325 535 415 588 Q 350 622 255 595 Z" fill="#38BDF8" stroke="#1E1B2E" stroke-width="2"/>
+  <g stroke="#1E1B2E" stroke-width="2">
+    <polygon points="285,578 296,542 308,578" fill="#A5F3FC"/>
+    <polygon points="305,582 318,552 330,582" fill="#5AC8FA"/>
+    <polygon points="385,572 396,544 406,572" fill="#A5F3FC"/>
+  </g>
+
+  <!-- BIOME 5: Sunspire Desert (South-Central Golden Dunes & Obelisk) -->
+  <path d="M 385 570 Q 425 465 555 460 Q 675 465 695 570 Q 545 605 385 570 Z" fill="#F59E0B" stroke="#1E1B2E" stroke-width="2.5"/>
+  <path d="M 420 555 Q 485 510 565 545 Q 625 515 675 555" fill="none" stroke="#FDE68A" stroke-width="4" opacity="0.75"/>
+  <polygon points="550,535 558,472 566,535" fill="#FDE68A" stroke="#1E1B2E" stroke-width="2"/>
+  <ellipse cx="485" cy="545" rx="24" ry="10" fill="#38BDF8" stroke="#1E1B2E" stroke-width="1.8"/>
+
+  <!-- BIOME 6: Mystic Hollow (Central Twilight Violet Grove) -->
+  <path d="M 445 385 Q 465 290 580 290 Q 675 305 680 398 Q 565 425 445 385 Z" fill="#3B266B" stroke="#1E1B2E" stroke-width="2.5"/>
+  <g stroke="#1E1B2E" stroke-width="2">
+    <rect x="520" y="340" width="8" height="22" fill="#EDE1C5"/>
+    <path d="M 504 342 Q 524 316 544 342 Z" fill="#C4B5FD"/>
+    <rect x="605" y="352" width="7" height="18" fill="#EDE1C5"/>
+    <path d="M 592 354 Q 608 332 624 354 Z" fill="#8B5CF6"/>
+  </g>
+
+  <!-- BIOME 7: Ashen Caldera (East Volcanic Obsidian Crater & Magma) -->
+  <path d="M 685 510 Q 705 395 815 390 Q 905 405 905 505 Q 810 565 685 510 Z" fill="#3B1D26" stroke="#1E1B2E" stroke-width="2.5"/>
+  <polygon points="755,470 800,395 845,470" fill="#2A1822" stroke="#1E1B2E" stroke-width="2.5"/>
+  <ellipse cx="800" cy="400" rx="16" ry="6" fill="#FB923C"/>
+  <path d="M 795 406 Q 785 455 815 515" fill="none" stroke="#FB923C" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- BIOME 8: Celestial Isles (East-Upper Floating Sky Terrace) -->
+  <g transform="translate(1055, 360)">
+    <path d="M -85 15 L 85 15 L 40 72 L -20 82 Z" fill="#64748B" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="0" cy="14" rx="90" ry="22" fill="#E2E8F0" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="0" cy="12" rx="76" ry="16" fill="#7DD3FC" opacity="0.5"/>
+    <path d="M -40 10 L -40 -26 A 18 18 0 0 1 40 -26 L 40 10" fill="none" stroke="#F4B942" stroke-width="6"/>
+  </g>
+
+  <!-- BIOME 9: Moonveil Realm (North Starlit Crescent Isle) -->
+  <g transform="translate(815, 200)">
+    <path d="M -92 15 L 92 15 L 42 74 L -32 76 Z" fill="#23203A" stroke="#1E1B2E" stroke-width="2.5"/>
+    <ellipse cx="0" cy="14" rx="95" ry="22" fill="#312E81" stroke="#1E1B2E" stroke-width="2.5"/>
+    <path d="M -16 -36 A 24 24 0 1 0 16 2 A 18 18 0 1 1 -16 -36 Z" fill="#E879F9" stroke="#1E1B2E" stroke-width="2"/>
+  </g>
+
+  <!-- BIOME 10: Numeria Citadel (Zenith Royal Floating Island) -->
+  <g transform="translate(1105, 165)">
+    <path d="M -98 22 L 98 22 L 48 88 L -35 92 Z" fill="#4C426B" stroke="#1E1B2E" stroke-width="3"/>
+    <ellipse cx="0" cy="20" rx="102" ry="20" fill="#58BD5C" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="-52" y="-28" width="104" height="48" rx="6" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="-24" y="-76" width="48" height="96" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="2.5"/>
+    <polygon points="-32,-76 0,-118 32,-76" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="0" cy="-132" r="14" fill="none" stroke="#5AC8FA" stroke-width="3.5"/>
+  </g>
+
+  <!-- Winding Adventure Trail Connecting 1 -> 10 -->
+  <path d="M 165 520 Q 250 568 335 572 Q 395 520 245 400 Q 175 320 270 235 Q 410 380 545 520 Q 595 445 565 355 Q 690 420 800 475 Q 960 445 1055 370 Q 945 270 815 205 Q 955 155 1105 178"
+        fill="none" stroke="#1E1B2E" stroke-width="10" stroke-linecap="round" stroke-dasharray="14,12" opacity="0.55"/>
+  <path d="M 165 520 Q 250 568 335 572 Q 395 520 245 400 Q 175 320 270 235 Q 410 380 545 520 Q 595 445 565 355 Q 690 420 800 475 Q 960 445 1055 370 Q 945 270 815 205 Q 955 155 1105 178"
+        fill="none" stroke="#FFD86B" stroke-width="5" stroke-linecap="round" stroke-dasharray="14,12"/>
+</svg>
+

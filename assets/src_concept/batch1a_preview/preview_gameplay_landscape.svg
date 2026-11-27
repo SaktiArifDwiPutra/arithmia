@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="meadowSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EC6E8"/>
+      <stop offset="65%" stop-color="#BDE8F4"/>
+      <stop offset="100%" stop-color="#D9F99D"/>
+    </linearGradient>
+    <linearGradient id="meadowGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="40%" stop-color="#3B8E40"/>
+      <stop offset="100%" stop-color="#275E2B"/>
+    </linearGradient>
+    <linearGradient id="parchmentCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="45%" stop-color="#F9F2E1"/>
+      <stop offset="100%" stop-color="#EDE1C5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Schematic Stage Placeholder Backdrop (No final character/env art in Batch 1A) -->
+  <rect width="1280" height="720" fill="url(#meadowSky)"/>
+  <path d="M 0 430 Q 320 385 640 420 Q 980 455 1280 400 L 1280 720 L 0 720 Z" fill="#6BBF6E" opacity="0.55"/>
+  <rect x="0" y="455" width="1280" height="265" fill="url(#meadowGround)"/>
+  <line x1="0" y1="455" x2="1280" y2="455" stroke="#D9F99D" stroke-width="3" opacity="0.5"/>
+
+  <!-- Non-illustrated Actor Stage Placeholders -->
+  <g opacity="0.72">
+    <ellipse cx="265" cy="482" rx="68" ry="14" fill="#1E1B2E" opacity="0.28"/>
+    <rect x="220" y="320" width="90" height="158" rx="22" fill="#23203A" fill-opacity="0.35" stroke="#FFFDF7" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="265" y="402" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="13" fill="#FFFDF7">Arithmancer</text>
+    <circle cx="170" cy="340" r="28" fill="#23203A" fill-opacity="0.35" stroke="#FFD86B" stroke-width="2" stroke-dasharray="5,4"/>
+    <text x="170" y="344" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="11" fill="#FFD86B">Piko</text>
+
+    <ellipse cx="995" cy="482" rx="84" ry="16" fill="#1E1B2E" opacity="0.28"/>
+    <rect x="920" y="295" width="150" height="184" rx="24" fill="#23203A" fill-opacity="0.35" stroke="#FFFDF7" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="995" y="388" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="13" fill="#FFFDF7">Encounter / Guardian</text>
+    <text x="995" y="406" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="600" font-size="11" fill="#C5BFE0">(Batch 2 Placeholder)</text>
+  </g>
+
+  <!-- ==================== TOP HUD BAR (1280x72) ==================== -->
+  <rect x="0" y="0" width="1280" height="72" fill="#23203A" fill-opacity="0.94"/>
+  <line x1="0" y1="71" x2="1280" y2="71" stroke="#F4B942" stroke-width="3"/>
+
+  <!-- Region Identity Pill -->
+  <rect x="24" y="14" width="268" height="44" rx="12" fill="#322E52" stroke="#F4B942" stroke-width="1.5"/>
+  <text x="158" y="41" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="#FFFDF7">Verdant Meadows • Stage 2</text>
+
+  <!-- 3 Focus Hearts -->
+  <g transform="translate(310, 17) scale(0.58)">
+    <path d="M 32 54 C 32 54 9 39 9 23 C 9 14.5 15.8 9 23 9 C 27.6 9 30.8 11.4 32 14.2 C 33.2 11.4 36.4 9 41 9 C 48.2 9 55 14.5 55 23 C 55 39 32 54 32 54 Z" fill="#FF6B7A" stroke="#1E1B2E" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(350, 17) scale(0.58)">
+    <path d="M 32 54 C 32 54 9 39 9 23 C 9 14.5 15.8 9 23 9 C 27.6 9 30.8 11.4 32 14.2 C 33.2 11.4 36.4 9 41 9 C 48.2 9 55 14.5 55 23 C 55 39 32 54 32 54 Z" fill="#FF6B7A" stroke="#1E1B2E" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(390, 17) scale(0.58)">
+    <path d="M 32 54 C 32 54 9 39 9 23 C 9 14.5 15.8 9 23 9 C 27.6 9 30.8 11.4 32 14.2 C 33.2 11.4 36.4 9 41 9 C 48.2 9 55 14.5 55 23 C 55 39 32 54 32 54 Z" fill="#4B4763" stroke="#1E1B2E" stroke-width="3.5"/>
+  </g>
+
+  <!-- Center Stage Progress Bar -->
+  <g transform="translate(460, 21)">
+    <rect x="0" y="0" width="360" height="30" rx="15" fill="#161426" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="3" y="3" width="220" height="24" rx="12" fill="#38C172"/>
+    <path d="M 10 7 L 216 7" stroke="#74F2A8" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <rect x="1" y="1" width="358" height="28" rx="14" fill="none" stroke="#F4B942" stroke-width="2"/>
+    <text x="180" y="20" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="14" fill="#FFFDF7">4 / 8</text>
+  </g>
+
+  <!-- Right: Coin Counter, Timer Pill, Pause -->
+  <g transform="translate(888, 13)">
+    <rect x="0" y="0" width="124" height="46" rx="23" fill="#322E52" stroke="#1E1B2E" stroke-width="2"/>
+    <circle cx="24" cy="23" r="14" fill="#FFD86B" stroke="#1E1B2E" stroke-width="2"/>
+    <line x1="18" y1="20" x2="30" y2="20" stroke="#8F5B09" stroke-width="1.6"/>
+    <line x1="18" y1="26" x2="30" y2="26" stroke="#8F5B09" stroke-width="1.6"/>
+    <text x="78" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="19" fill="#FFD86B">145</text>
+  </g>
+
+  <g transform="translate(1028, 13)">
+    <rect x="0" y="0" width="140" height="46" rx="23" fill="#322E52" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="2" y="2" width="136" height="42" rx="21" fill="none" stroke="#F4B942" stroke-width="1.5"/>
+    <g transform="translate(14, 10)">
+      <rect x="2" y="1" width="18" height="3.5" rx="1.5" fill="#F4B942" stroke="#1E1B2E" stroke-width="1.4"/>
+      <rect x="2" y="21.5" width="18" height="3.5" rx="1.5" fill="#F4B942" stroke="#1E1B2E" stroke-width="1.4"/>
+      <path d="M 4 4.5 L 18 4.5 L 12.5 13 L 18 21.5 L 4 21.5 L 9.5 13 Z" fill="#5AC8FA" fill-opacity="0.35" stroke="#1E1B2E" stroke-width="1.5"/>
+      <path d="M 7 19.5 L 15 19.5 L 11 14 Z" fill="#FFD86B"/>
+    </g>
+    <text x="88" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="20" fill="#FFFDF7">68s</text>
+  </g>
+
+  <rect x="1186" y="13" width="46" height="46" rx="12" fill="#322E52" stroke="#F4B942" stroke-width="1.5"/>
+  <rect x="1201" y="25" width="5" height="22" rx="2" fill="#FFFDF7"/>
+  <rect x="1212" y="25" width="5" height="22" rx="2" fill="#FFFDF7"/>
+
+  <!-- ==================== EQUATION PLAQUE ==================== -->
+  <g transform="translate(360, 114)">
+    <rect x="14" y="8" width="532" height="118" rx="20" fill="#161426" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="14" y="4" width="532" height="116" rx="20" fill="#23203A" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="19" y="9" width="522" height="106" rx="16" fill="none" stroke="#F4B942" stroke-width="2.5"/>
+    <rect x="4" y="38" width="24" height="50" rx="8" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="16" cy="63" r="6" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+    <rect x="532" y="38" width="24" height="50" rx="8" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="544" cy="63" r="6" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+    <text x="280" y="81" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="60" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="5" paint-order="stroke">1 × 7 = ?</text>
+  </g>
+
+  <!-- Streak Pill -->
+  <rect x="556" y="252" width="168" height="34" rx="17" fill="#23203A" fill-opacity="0.9" stroke="#F4B942" stroke-width="1.5"/>
+  <text x="640" y="274" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#FFD86B">Streak: 3× (+2 Coins)</text>
+
+  <!-- ==================== 1x4 ANSWER CARD ROW (y=550) ==================== -->
+  <!-- Card 1 (x=124) -->
+  <g transform="translate(124, 550)">
+    <rect x="0" y="6" width="240" height="108" rx="16" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="240" height="104" rx="16" fill="url(#parchmentCard)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="8" y="10" width="224" height="88" rx="11" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <rect x="14" y="14" width="24" height="24" rx="6" fill="#322E52" opacity="0.14"/>
+    <text x="26" y="31" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#5A5278">1</text>
+    <text x="120" y="70" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="44" fill="#241E38">6</text>
+  </g>
+
+  <!-- Card 2 (x=388) -->
+  <g transform="translate(388, 550)">
+    <rect x="0" y="6" width="240" height="108" rx="16" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="240" height="104" rx="16" fill="url(#parchmentCard)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="8" y="10" width="224" height="88" rx="11" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <rect x="14" y="14" width="24" height="24" rx="6" fill="#322E52" opacity="0.14"/>
+    <text x="26" y="31" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#5A5278">2</text>
+    <text x="120" y="70" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="44" fill="#241E38">7</text>
+  </g>
+
+  <!-- Card 3 (x=652) -->
+  <g transform="translate(652, 550)">
+    <rect x="0" y="6" width="240" height="108" rx="16" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="240" height="104" rx="16" fill="url(#parchmentCard)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="8" y="10" width="224" height="88" rx="11" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <rect x="14" y="14" width="24" height="24" rx="6" fill="#322E52" opacity="0.14"/>
+    <text x="26" y="31" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#5A5278">3</text>
+    <text x="120" y="70" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="44" fill="#241E38">8</text>
+  </g>
+
+  <!-- Card 4 (x=916) -->
+  <g transform="translate(916, 550)">
+    <rect x="0" y="6" width="240" height="108" rx="16" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="240" height="104" rx="16" fill="url(#parchmentCard)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="8" y="10" width="224" height="88" rx="11" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <rect x="14" y="14" width="24" height="24" rx="6" fill="#322E52" opacity="0.14"/>
+    <text x="26" y="31" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#5A5278">4</text>
+    <text x="120" y="70" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="44" fill="#241E38">14</text>
+  </g>
+
+  <!-- Watermark label -->
+  <text x="1256" y="702" text-anchor="end" font-family="Nunito, sans-serif" font-weight="700" font-size="12" fill="#FFFDF7" opacity="0.75">Batch 1A Landscape Mockup (1280×720) — EN Sample</text>
+</svg>
+

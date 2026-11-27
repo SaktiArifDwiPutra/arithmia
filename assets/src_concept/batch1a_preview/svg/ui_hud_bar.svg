@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 108" width="512" height="108">
+  <!-- Translucent deep slate HUD strip -->
+  <rect x="0" y="0" width="512" height="102" fill="#23203A" fill-opacity="0.93"/>
+  <!-- Subtle top highlight -->
+  <line x1="0" y1="1.5" x2="512" y2="1.5" stroke="#322E52" stroke-width="3"/>
+  <!-- Bottom gold filigree rule + ink shadow -->
+  <line x1="0" y1="102" x2="512" y2="102" stroke="#F4B942" stroke-width="3"/>
+  <line x1="0" y1="105.5" x2="512" y2="105.5" stroke="#1E1B2E" stroke-width="3"/>
+</svg>
+

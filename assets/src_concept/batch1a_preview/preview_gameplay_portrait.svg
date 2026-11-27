@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <linearGradient id="meadowSkyP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EC6E8"/>
+      <stop offset="55%" stop-color="#BDE8F4"/>
+      <stop offset="100%" stop-color="#D9F99D"/>
+    </linearGradient>
+    <linearGradient id="meadowGroundP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="35%" stop-color="#3B8E40"/>
+      <stop offset="100%" stop-color="#275E2B"/>
+    </linearGradient>
+    <linearGradient id="parchmentCardP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="45%" stop-color="#F9F2E1"/>
+      <stop offset="100%" stop-color="#EDE1C5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Portrait Viewport (720x1280) Schematic Backdrop -->
+  <rect width="720" height="1280" fill="url(#meadowSkyP)"/>
+  <path d="M 0 400 Q 180 365 360 390 Q 540 415 720 375 L 720 1280 L 0 1280 Z" fill="#6BBF6E" opacity="0.55"/>
+  <rect x="0" y="435" width="720" height="845" fill="url(#meadowGroundP)"/>
+  <line x1="0" y1="435" x2="720" y2="435" stroke="#D9F99D" stroke-width="3" opacity="0.5"/>
+
+  <!-- Top Notch Safe Margin Indicator (y=0..44) -->
+  <rect x="0" y="0" width="720" height="44" fill="#23203A" fill-opacity="0.95"/>
+  <text x="360" y="26" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="11" fill="#C5BFE0" opacity="0.7">Mobile Safe-Area Top Margin (env(safe-area-inset-top))</text>
+
+  <!-- ==================== DUAL-ROW PORTRAIT HUD BAR (y=44..156) ==================== -->
+  <rect x="0" y="44" width="720" height="114" fill="#23203A" fill-opacity="0.95"/>
+  <line x1="0" y1="157" x2="720" y2="157" stroke="#F4B942" stroke-width="3"/>
+
+  <!-- Row 1: Region Pill (ID sample), Focus Hearts, Timer, Pause -->
+  <rect x="24" y="54" width="244" height="42" rx="11" fill="#322E52" stroke="#F4B942" stroke-width="1.5"/>
+  <text x="146" y="80" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#FFFDF7">Padang Hijau • Tahap 2</text>
+
+  <!-- 3 Focus Hearts -->
+  <g transform="translate(284, 56) scale(0.55)">
+    <path d="M 32 54 C 32 54 9 39 9 23 C 9 14.5 15.8 9 23 9 C 27.6 9 30.8 11.4 32 14.2 C 33.2 11.4 36.4 9 41 9 C 48.2 9 55 14.5 55 23 C 55 39 32 54 32 54 Z" fill="#FF6B7A" stroke="#1E1B2E" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(322, 56) scale(0.55)">
+    <path d="M 32 54 C 32 54 9 39 9 23 C 9 14.5 15.8 9 23 9 C 27.6 9 30.8 11.4 32 14.2 C 33.2 11.4 36.4 9 41 9 C 48.2 9 55 14.5 55 23 C 55 39 32 54 32 54 Z" fill="#FF6B7A" stroke="#1E1B2E" stroke-width="3.5"/>
+  </g>
+  <g transform="translate(360, 56) scale(0.55)">
+    <path d="M 32 54 C 32 54 9 39 9 23 C 9 14.5 15.8 9 23 9 C 27.6 9 30.8 11.4 32 14.2 C 33.2 11.4 36.4 9 41 9 C 48.2 9 55 14.5 55 23 C 55 39 32 54 32 54 Z" fill="#4B4763" stroke="#1E1B2E" stroke-width="3.5"/>
+  </g>
+
+  <!-- Coin Counter -->
+  <g transform="translate(412, 54)">
+    <rect x="0" y="0" width="98" height="42" rx="21" fill="#322E52" stroke="#1E1B2E" stroke-width="2"/>
+    <circle cx="21" cy="21" r="12" fill="#FFD86B" stroke="#1E1B2E" stroke-width="1.8"/>
+    <text x="64" y="27" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="17" fill="#FFD86B">145</text>
+  </g>
+
+  <!-- Timer Pill -->
+  <g transform="translate(520, 54)">
+    <rect x="0" y="0" width="114" height="42" rx="21" fill="#322E52" stroke="#F4B942" stroke-width="1.5"/>
+    <text x="57" y="27" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="18" fill="#FFFDF7">⏳ 68s</text>
+  </g>
+
+  <!-- Pause Button (>=48x48 target) -->
+  <rect x="646" y="51" width="48" height="48" rx="12" fill="#322E52" stroke="#F4B942" stroke-width="1.5"/>
+  <rect x="662" y="64" width="5" height="22" rx="2" fill="#FFFDF7"/>
+  <rect x="673" y="64" width="5" height="22" rx="2" fill="#FFFDF7"/>
+
+  <!-- Row 2: Full-width Stage / Boss Health Bar -->
+  <g transform="translate(80, 112)">
+    <rect x="0" y="0" width="560" height="28" rx="14" fill="#161426" stroke="#1E1B2E" stroke-width="2.5"/>
+    <rect x="3" y="3" width="340" height="22" rx="11" fill="#38C172"/>
+    <path d="M 10 7 L 336 7" stroke="#74F2A8" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <rect x="1" y="1" width="558" height="26" rx="13" fill="none" stroke="#F4B942" stroke-width="2"/>
+    <text x="280" y="19" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="14" fill="#FFFDF7">Kemajuan Tahap: 4 / 8</text>
+  </g>
+
+  <!-- ==================== UPPER-MID ARENA PLACEHOLDERS ==================== -->
+  <g opacity="0.72">
+    <ellipse cx="195" cy="452" rx="58" ry="12" fill="#1E1B2E" opacity="0.28"/>
+    <rect x="150" y="302" width="90" height="146" rx="20" fill="#23203A" fill-opacity="0.35" stroke="#FFFDF7" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="195" y="378" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="13" fill="#FFFDF7">Arithmancer</text>
+    <circle cx="104" cy="322" r="24" fill="#23203A" fill-opacity="0.35" stroke="#FFD86B" stroke-width="2" stroke-dasharray="5,4"/>
+    <text x="104" y="326" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="11" fill="#FFD86B">Piko</text>
+
+    <ellipse cx="525" cy="442" rx="74" ry="14" fill="#1E1B2E" opacity="0.28"/>
+    <rect x="455" y="258" width="140" height="180" rx="24" fill="#23203A" fill-opacity="0.35" stroke="#FFFDF7" stroke-width="2" stroke-dasharray="6,5"/>
+    <text x="525" y="346" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="13" fill="#FFFDF7">Encounter / Guardian</text>
+    <text x="525" y="364" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="600" font-size="11" fill="#C5BFE0">(Batch 2 Placeholder)</text>
+  </g>
+
+  <!-- ==================== PORTRAIT EQUATION PLAQUE (620x130 at y=492) ==================== -->
+  <g transform="translate(50, 492)">
+    <rect x="14" y="8" width="592" height="118" rx="20" fill="#161426" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="14" y="4" width="592" height="116" rx="20" fill="#23203A" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="19" y="9" width="582" height="106" rx="16" fill="none" stroke="#F4B942" stroke-width="2.5"/>
+    <rect x="4" y="38" width="24" height="50" rx="8" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="16" cy="63" r="6" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+    <rect x="592" y="38" width="24" height="50" rx="8" fill="#F4B942" stroke="#1E1B2E" stroke-width="2.5"/>
+    <circle cx="604" cy="63" r="6" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="2"/>
+    <text x="310" y="79" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="56" fill="#FFFDF7" stroke="#1E1B2E" stroke-width="5" paint-order="stroke">1 × 7 = ?</text>
+  </g>
+
+  <!-- ==================== 2x2 THUMB-ZONE ANSWER GRID (296x140 cards) ==================== -->
+  <!-- Row 1: y=675 (x=52, x=372) -->
+  <g transform="translate(52, 675)">
+    <rect x="0" y="7" width="296" height="133" rx="18" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="296" height="130" rx="18" fill="url(#parchmentCardP)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="9" y="11" width="278" height="112" rx="12" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <text x="148" y="84" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="48" fill="#241E38">6</text>
+  </g>
+
+  <g transform="translate(372, 675)">
+    <rect x="0" y="7" width="296" height="133" rx="18" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="296" height="130" rx="18" fill="url(#parchmentCardP)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="9" y="11" width="278" height="112" rx="12" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <text x="148" y="84" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="48" fill="#241E38">7</text>
+  </g>
+
+  <!-- Row 2: y=845 (x=52, x=372) -->
+  <g transform="translate(52, 845)">
+    <rect x="0" y="7" width="296" height="133" rx="18" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="296" height="130" rx="18" fill="url(#parchmentCardP)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="9" y="11" width="278" height="112" rx="12" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <text x="148" y="84" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="48" fill="#241E38">8</text>
+  </g>
+
+  <g transform="translate(372, 845)">
+    <rect x="0" y="7" width="296" height="133" rx="18" fill="#C7B692" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="0" y="2" width="296" height="130" rx="18" fill="url(#parchmentCardP)" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="9" y="11" width="278" height="112" rx="12" fill="none" stroke="#D8C9A6" stroke-width="1.5"/>
+    <text x="148" y="84" text-anchor="middle" font-family="Fredoka, 'Trebuchet MS', sans-serif" font-weight="700" font-size="48" fill="#241E38">14</text>
+  </g>
+
+  <!-- Footer Streak & Safe Bottom Margin -->
+  <rect x="220" y="1028" width="280" height="42" rx="21" fill="#23203A" fill-opacity="0.92" stroke="#F4B942" stroke-width="1.5"/>
+  <text x="360" y="1055" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="17" fill="#FFD86B">Runtun 3× (+2 Koin)</text>
+
+  <text x="360" y="1256" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="700" font-size="12" fill="#FFFDF7" opacity="0.75">Batch 1A Portrait Mockup (720×1280) — ID Sample + Safe-Area Bottom Margin</text>
+</svg>
+

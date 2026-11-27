@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 512" width="1024" height="512">
+  <defs>
+    <radialGradient id="cyanAura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#E0F7FF" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#5AC8FA" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#3B82C4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5AC8FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cometTrail" x1="0" y1="0.5" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#5AC8FA" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#5AC8FA" stop-opacity="0.65"/>
+      <stop offset="80%" stop-color="#FFD86B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFDF7" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3B0"/>
+      <stop offset="50%" stop-color="#F4B942"/>
+      <stop offset="100%" stop-color="#B87D14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Solid white concept backdrop -->
+  <rect width="1024" height="512" fill="#FFFFFF"/>
+
+  <!-- Outer soft arcane wake -->
+  <path d="M 90 256 Q 340 165 690 148 Q 845 142 865 256 Q 845 370 690 364 Q 340 347 90 256 Z"
+        fill="url(#cometTrail)" opacity="0.5"/>
+
+  <!-- Stylized cel-shaded trailing ribbons (flying RIGHT) -->
+  <path d="M 135 256 Q 390 198 690 198 L 710 314 Q 390 314 135 256 Z"
+        fill="#5AC8FA" stroke="#1E1B2E" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M 245 256 Q 450 220 695 224 L 695 288 Q 450 292 245 256 Z"
+        fill="#FFD86B" opacity="0.9"/>
+  <path d="M 380 256 Q 520 238 695 242 L 695 270 Q 520 274 380 256 Z"
+        fill="#FFFDF7"/>
+
+  <!-- Back arc of tilted Golden Rune Ring -->
+  <ellipse cx="725" cy="256" rx="92" ry="138" transform="rotate(-14 725 256)"
+           fill="none" stroke="#1E1B2E" stroke-width="34"/>
+  <ellipse cx="725" cy="256" rx="92" ry="138" transform="rotate(-14 725 256)"
+           fill="none" stroke="url(#goldRing)" stroke-width="18"/>
+
+  <!-- Central Cyan Magic Crystal Orb -->
+  <circle cx="725" cy="256" r="102" fill="url(#cyanAura)"/>
+  <circle cx="725" cy="256" r="76" fill="#5AC8FA" stroke="#1E1B2E" stroke-width="9"/>
+  <circle cx="716" cy="248" r="56" fill="#9BE2FF"/>
+  <!-- Geometric sparkle / plus rune inside core -->
+  <polygon points="725,204 739,242 777,256 739,270 725,308 711,270 673,256 711,242"
+           fill="#FFFDF7" stroke="#3B82C4" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="696" cy="222" r="14" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Seamless Front Arc of Golden Ring (no crossing endcaps) -->
+  <g transform="rotate(-14 725 256)">
+    <path d="M 725 118 A 92 138 0 0 1 725 394"
+          fill="none" stroke="#1E1B2E" stroke-width="34"/>
+    <path d="M 725 110 A 92 138 0 0 1 725 402"
+          fill="none" stroke="url(#goldRing)" stroke-width="18"/>
+  </g>
+
+  <!-- Floating Diamond & Star Sparks around trail -->
+  <g stroke="#1E1B2E" stroke-width="6" stroke-linejoin="round">
+    <polygon points="555,148 570,174 555,200 540,174" fill="#FFD86B"/>
+    <polygon points="465,334 478,356 465,378 452,356" fill="#5AC8FA"/>
+    <polygon points="880,170 894,196 920,210 894,224 880,250 866,224 840,210 866,196" fill="#FFD86B"/>
+    <circle cx="330" cy="186" r="15" fill="#FFF3B0"/>
+    <circle cx="235" cy="316" r="12" fill="#5AC8FA"/>
+  </g>
+</svg>

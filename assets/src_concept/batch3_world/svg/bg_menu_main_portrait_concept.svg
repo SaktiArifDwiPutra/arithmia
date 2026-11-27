@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" width="720" height="1280">
+  <defs>
+    <linearGradient id="skyMenuP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D7EC4"/>
+      <stop offset="40%" stop-color="#7FD3F2"/>
+      <stop offset="72%" stop-color="#FFE9A8"/>
+      <stop offset="100%" stop-color="#3D9445"/>
+    </linearGradient>
+    <radialGradient id="abacusGlowP" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#5AC8FA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFD86B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cliffDarkP" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="32%" stop-color="#2F6E3B"/>
+      <stop offset="100%" stop-color="#192B2C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dedicated Vertical Portrait Sky + Citadel + Cliff Terrace -->
+  <rect width="720" height="1280" fill="url(#skyMenuP)"/>
+
+  <!-- Soft High Clouds framing Title Area -->
+  <g fill="#FFFDF7" opacity="0.78">
+    <path d="M 35 230 Q 65 190 125 202 Q 170 172 225 198 Q 270 195 288 230 Z"/>
+    <path d="M 455 195 Q 490 160 545 170 Q 595 140 650 168 Q 690 165 705 195 Z"/>
+  </g>
+
+  <!-- Distant Valley Peaks -->
+  <path d="M 0 545 L 125 430 L 270 515 L 430 415 L 595 505 L 720 435 L 720 1280 L 0 1280 Z" fill="#5D7CB8" opacity="0.45"/>
+
+  <!-- Centered Floating Numeria Citadel & Grand Abacus (Above Heroes) -->
+  <circle cx="360" cy="220" r="165" fill="url(#abacusGlowP)" opacity="0.6"/>
+  <g transform="translate(360, 325) scale(0.76)">
+    <path d="M -150 30 L 150 30 L 85 122 L 10 150 L -75 115 Z" fill="#4C426B" stroke="#1E1B2E" stroke-width="3"/>
+    <path d="M -82 32 L -72 135 M 82 32 L 90 130" stroke="#5AC8FA" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+    <ellipse cx="0" cy="30" rx="154" ry="20" fill="#58BD5C" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="-100" y="-40" width="200" height="70" rx="8" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="-118" y="-78" width="34" height="106" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="3"/>
+    <polygon points="-126,-78 -101,-125 -76,-78" fill="#3B82C4" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="84" y="-78" width="34" height="106" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="3"/>
+    <polygon points="76,-78 101,-125 126,-78" fill="#3B82C4" stroke="#1E1B2E" stroke-width="3"/>
+    <rect x="-42" y="-122" width="84" height="150" fill="#F9F2E1" stroke="#1E1B2E" stroke-width="3"/>
+    <polygon points="-50,-122 0,-186 50,-122" fill="#F4B942" stroke="#1E1B2E" stroke-width="3"/>
+    <circle cx="0" cy="-212" r="24" fill="none" stroke="#FFD86B" stroke-width="5"/>
+    <line x1="-16" y1="-218" x2="16" y2="-218" stroke="#FFD86B" stroke-width="3"/>
+    <line x1="-16" y1="-206" x2="16" y2="-206" stroke="#FFD86B" stroke-width="3"/>
+  </g>
+
+  <!-- Tranquil Lower Cliffside Stage (Calm Dark Emerald Backdrop for Stacked Buttons y=610..1280) -->
+  <path d="M 0 585 Q 180 545 360 572 Q 540 600 720 558 L 720 1280 L 0 1280 Z" fill="url(#cliffDarkP)" stroke="#1E1B2E" stroke-width="3"/>
+  <path d="M 180 582 Q 360 562 540 585 Q 480 625 240 625 Z" fill="#D8C9A6" stroke="#6E5A44" stroke-width="2" opacity="0.85"/>
+  <!-- Framing Shrubs on Side Edges Only (Center clear for stacked buttons) -->
+  <g stroke="#1E1B2E" stroke-width="2.5">
+    <circle cx="38" cy="610" r="44" fill="#2F6E3B"/>
+    <circle cx="682" cy="596" r="48" fill="#2F6E3B"/>
+  </g>
+</svg>
+

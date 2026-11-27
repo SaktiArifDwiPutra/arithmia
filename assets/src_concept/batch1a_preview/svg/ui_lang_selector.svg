@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48">
+  <!-- Pill track -->
+  <rect x="2" y="2" width="176" height="44" rx="22" fill="#161426" stroke="#1E1B2E" stroke-width="2.5"/>
+  <rect x="4" y="4" width="172" height="40" rx="20" fill="none" stroke="#322E52" stroke-width="1.5"/>
+  <!-- Active pill (EN selected state) -->
+  <rect x="6" y="6" width="84" height="36" rx="18" fill="#F4B942" stroke="#1E1B2E" stroke-width="2"/>
+  <path d="M 16 10 L 80 10" stroke="#FFF9EC" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <text x="48" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="#241E38">EN</text>
+  <text x="132" y="30" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="16" fill="#C5BFE0">ID</text>
+</svg>
+
